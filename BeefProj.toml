@@ -1,0 +1,31 @@
+FileVersion = 1
+
+[Project]
+Name = "wasmtime"
+Version = "0"
+DefaultNamespace = "Wasmtime"
+Aliases = ["wasmtime-beef"]
+
+[[ProjectFolder.Items]]
+Type = "IgnoreSource"
+Name = "Export.bf"
+
+[[ProjectFolder.Items]]
+Type = "IgnoreSource"
+Name = "Import.bf"
+
+[[ProjectFolder.Items]]
+Type = "IgnoreSource"
+Name = "Memory.cs"
+
+[[ProjectFolder.Items]]
+Type = "IgnoreSource"
+Name = "Table.cs"
+
+[[ProjectFolder.Items]]
+Type = "AutoFolder"
+Name = "Core"
+
+[[ProjectFolder.Items.Items]]
+Type = "IgnoreSource"
+Name = "CoreExport.bf"
